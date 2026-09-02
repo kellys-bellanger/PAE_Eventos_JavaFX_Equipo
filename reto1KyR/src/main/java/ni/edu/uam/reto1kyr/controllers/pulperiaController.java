@@ -42,6 +42,7 @@ public class pulperiaController {
     @FXML
     private void guardarProducto(ActionEvent event) {
         String codigo = txtCodigoGuardar.getText().trim();
+
         String nombre = txtNombre.getText().trim();
         String precioStr = txtPrecio.getText().trim();
         String cantidadStr = txtCantidad.getText().trim();
