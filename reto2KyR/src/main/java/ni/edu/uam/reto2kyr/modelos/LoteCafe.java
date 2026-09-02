@@ -14,6 +14,9 @@ public class LoteCafe {
         this.variedad = variedad;
         this.fechaRecepcion = fechaRecepcion;
     }
+    public void setQuintales(double quintales) {
+        this.quintales = quintales;
+    }
 
     public String getIdLote() { return idLote; }
     public String getProductor() { return productor; }
@@ -21,3 +24,4 @@ public class LoteCafe {
     public String getVariedad() { return variedad; }
     public String getFechaRecepcion() { return fechaRecepcion; }
 }
+
