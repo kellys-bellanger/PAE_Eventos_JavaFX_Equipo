@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Alert?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox spacing="20.0" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="ni.edu.uam.reto1kyr.controllers.pulperiaController">
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+    </padding>
+
+    <!-- Panel Izquierdo: Formulario y Búsqueda -->
+    <VBox spacing="20.0">
+        <!-- Caja Registro -->
+        <VBox spacing="10.0" style="-fx-border-color: #ccc; -fx-border-radius: 5; -fx-padding: 10;">
+            <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="Registrar Producto" />
+            <HBox spacing="10.0">
+                <Label text="Código:   " />
+                <TextField fx:id="txtCodigoGuardar" />
+            </HBox>
+            <HBox spacing="10.0">
+                <Label text="Nombre:  " />
+                <TextField fx:id="txtNombre" />
+            </HBox>
+            <HBox spacing="10.0">
+                <Label text="Precio:    " />
+                <TextField fx:id="txtPrecio" />
+            </HBox>
+            <HBox spacing="10.0">
+                <Label text="Cantidad:" />
+                <TextField fx:id="txtCantidad" />
+            </HBox>
+            <Button onAction="#guardarProducto" text="Guardar Producto" />
+        </VBox>
+
+        <!-- Caja Búsqueda -->
+        <VBox spacing="10.0" style="-fx-border-color: #ccc; -fx-border-radius: 5; -fx-padding: 10;">
+            <Label style="-fx-font-weight: bold; -fx-font-size: 14px;" text="Buscar Existencias" />
+            <TextField fx:id="txtCodigoBuscar" onKeyPressed="#buscarProducto" promptText="Ingrese código y presione ENTER" />
+        </VBox>
+    </VBox>
+
+    <!-- Panel Derecho: Tabla -->
+    <TableView fx:id="tabla" HBox.hgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colCodigo" prefWidth="100.0" text="Código" />
+            <TableColumn fx:id="colNombre" prefWidth="150.0" text="Nombre" />
+            <TableColumn fx:id="colPrecio" prefWidth="100.0" text="Precio" />
+            <TableColumn fx:id="colCantidad" prefWidth="100.0" text="Existencia" />
+        </columns>
+    </TableView>
+</HBox>
