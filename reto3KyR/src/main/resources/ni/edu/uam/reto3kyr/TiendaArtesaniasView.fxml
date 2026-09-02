@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="500.0" prefWidth="750.0" spacing="0.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.reto2kyr.controllers.TiendaArtesaniasController">
+    <children>
+        <MenuBar>
+            <menus>
+                <Menu text="Catálogo">
+                    <items>
+                        <MenuItem fx:id="menuVerProductos" onAction="#handleVerCatálogo" text="Ver Productos" />
+                        <MenuItem fx:id="menuNuevoProducto" onAction="#handleNuevo" text="Nuevo Producto" />
+                    </items>
+                </Menu>
+                <Menu text="Ventas">
+                    <items>
+                        <MenuItem fx:id="menuRegistrarVenta" onAction="#handleRegistrarVenta" text="Registrar Venta" />
+                        <MenuItem fx:id="menuHistorial" onAction="#handleVerHistorial" text="Historial de Ventas" />
+                    </items>
+                </Menu>
+                <Menu text="Ayuda">
+                    <items>
+                        <MenuItem fx:id="menuAcercaDe" onAction="#handleAcercaDe" text="Acerca de" />
+                    </items>
+                </Menu>
+            </menus>
+        </MenuBar>
+
+        <ToolBar prefHeight="40.0">
+            <items>
+                <Button fx:id="btnNuevo" onAction="#handleNuevo" text="📄 Nuevo" />
+                <Button fx:id="btnGuardar" onAction="#handleGuardar" text="💾 Guardar" />
+                <Separator orientation="VERTICAL" />
+                <Button fx:id="btnBuscar" onAction="#handleBuscar" text="🔍 Buscar" />
+            </items>
+        </ToolBar>
+
+        <StackPane VBox.vgrow="ALWAYS">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+            <children>
+                <Label fx:id="lblEstado" text="Bienvenido a la Tienda de Artesanías Nicaragüenses">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+            </children>
+        </StackPane>
+    </children>
+</VBox>
