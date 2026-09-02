@@ -5,13 +5,14 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.Font?>
 
-<VBox prefHeight="500.0" prefWidth="750.0" spacing="0.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.reto2kyr.controllers.TiendaArtesaniasController">
+<VBox prefHeight="500.0" prefWidth="750.0" spacing="0.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.reto3kyr.controller.TiendaArtesaniasController">
     <children>
         <MenuBar>
             <menus>
                 <Menu text="Catálogo">
                     <items>
-                        <MenuItem fx:id="menuVerProductos" onAction="#handleVerCatálogo" text="Ver Productos" />
+                        <!-- Se quitó la tilde de handleVerCatalogo -->
+                        <MenuItem fx:id="menuVerProductos" onAction="#handleVerCatalogo" text="Ver Productos" />
                         <MenuItem fx:id="menuNuevoProducto" onAction="#handleNuevo" text="Nuevo Producto" />
                     </items>
                 </Menu>

@@ -4,5 +4,6 @@ module ni.edu.uam.reto3kyr {
 
 
     opens ni.edu.uam.reto3kyr to javafx.fxml;
+    opens ni.edu.uam.reto3kyr.controller to javafx.fxml;
     exports ni.edu.uam.reto3kyr;
 }
